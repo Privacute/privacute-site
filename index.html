@@ -131,7 +131,7 @@
 </section>
 
 
-<section id="demo" style="display:{{ show.engage }};position:relative;padding:clamp(56px,8vw,96px) clamp(20px,5vw,64px) 0">
+<section id="demo" style="display:{{ show.demo }};position:relative;padding:clamp(56px,8vw,96px) clamp(20px,5vw,64px) 0">
 <div style="max-width:1000px;margin:0 auto">
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">Demo</div>
 <h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 24px">Watch the Demo</h2>
@@ -151,8 +151,13 @@
 <p style="margin:0 0 28px;color:rgba(242,242,245,.78);max-width:46ch">Audacute is open to early adopters. Tell us about your organization and we’ll reply.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
 <a href="mailto:info@privacute.com?subject=Early%20access%20request" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Request early access</a>
-<a href="Privacute-Capability-Statement.pdf" style="border:1px solid rgba(242,242,245,.3);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="border-color:#C084FC;color:#C084FC">Capability statement (PDF)</a>
+<a href="assets/Audacute-Synthetic-Sample-Report.pdf" download style="border:1px solid rgba(242,242,245,.3);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="border-color:#C084FC;color:#C084FC">Download Sample Audacute Report (Synthetic PDF)</a>
 </div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:20px;justify-content:center">
+<span style="font:400 14px/1.5 'JetBrains Mono',monospace;color:#F2F2F5">info@privacute.com</span>
+<button type="button" onClick="{{ copyEmail }}" style="background:transparent;border:1px solid rgba(192,132,252,.5);color:#C084FC;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border-radius:3px;cursor:pointer" style-hover="background:rgba(168,85,247,.15);color:#F2F2F5">{{ copyLabel }}</button>
+</div>
+<p style="margin:12px 0 0;color:rgba(242,242,245,.6);font-size:.9rem;text-align:center">Please do not include patient data or PHI in email inquiries.</p>
 </div>
 <div>
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,245,.6);margin-bottom:14px">Company data</div>
@@ -191,7 +196,19 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { scenario: 'ok', step: 0, introDone: false, page: 'home' };
+  state = { scenario: 'ok', step: 0, introDone: false, page: 'home', copied: false };
+  copyEmail = () => {
+    const email = 'info@privacute.com';
+    const done = () => { this.setState({ copied: true }); clearTimeout(this.copyTimer); this.copyTimer = setTimeout(() => this.setState({ copied: false }), 2000); };
+    const fallback = () => {
+      const t = document.createElement('textarea');
+      t.value = email; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t); done();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('info@privacute.com').then(done, fallback); else fallback();
+  };
   introRef = (el) => { this.intro = el; };
   skipIntro = () => { this.skipped = true; };
   heroRef = (el) => { this.hero = el; };
@@ -357,6 +374,7 @@ class Component extends DCLogic {
     const navItems = nav.map(([id, label]) => ({ label, go: (e) => { e.preventDefault(); this.go(id); }, color: page === id ? '#C084FC' : '#F2F2F5', line: page === id ? '#A855F7' : 'transparent' }));
     const show = {}; ['home', 'what', 'why', 'privacy'].forEach((k) => { show[k] = page === k ? 'block' : 'none'; });
     show.industries = show.services = show.ai = show.what; show.firm = show.engage = show.why;
+    show.demo = page === 'home' || page === 'why' ? 'block' : 'none';
     const goHome = (e) => { e.preventDefault(); this.go('home'); };
     const goPrivacy = (e) => { e.preventDefault(); this.go('privacy'); };
     const deny = scenario !== 'ok';
@@ -389,7 +407,7 @@ class Component extends DCLogic {
     const blank = (v) => ({ v, color: '#C084FC', border: '1px dashed #A855F7', pad: '2px 8px' });
     return {
       pageTitle: ({ home: '', what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] ? ({ what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] + ' | Privacute') : 'Privacute | AI Access Governance for Healthcare'),
-      introRef: this.introRef, skipIntro: this.skipIntro, transRef: this.transRef, heroRef: this.heroRef, navItems, show, goHome, goPrivacy,
+      introRef: this.introRef, skipIntro: this.skipIntro, transRef: this.transRef, heroRef: this.heroRef, navItems, show, goHome, goPrivacy, copyEmail: this.copyEmail, copyLabel: this.state.copied ? 'Copied!' : 'Copy email',
       cards: [['what','What we do','Audacute reviews AI-agent and service-account access logs for healthcare organizations, plus staff training.'],['why','Why Privacute','Zero AI on your data, offline or self-hosted, tool plus training. And how to join early adopters.']].map(([id,title,line]) => ({ title, line, go: (e) => { e.preventDefault(); this.go(id); } })),
       introDisplay: introDone ? 'none' : 'block', year: new Date().getFullYear(),
       tags: ['Health systems', 'Clinics', 'Pharmacies', 'Health tech', 'AI access governance', 'Non-human identity'],
