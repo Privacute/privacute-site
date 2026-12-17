@@ -11,13 +11,13 @@
 <x-dc>
 <helmet>
 <meta name="design_doc_mode" content="canvas-off">
-<meta name="description" content="Govern the AI. Teach the People. Audacute reviews AI-agent and service-account access logs for healthcare organizations. Offline or self-hosted. No AI on your data.">
+<meta name="description" content="Govern the AI. Teach the People. Privacute is a healthcare AI governance and risk partner: AI readiness, vendor, and cyber risk advisory, Audacute access log review (offline or self-hosted, no AI on your data), and staff training.">
 <meta name="theme-color" content="#0A0A11">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacute">
 <meta property="og:title" content="Privacute | AI Access Governance for Healthcare">
-<meta property="og:description" content="Govern the AI. Teach the People. Audacute reviews AI-agent and service-account access logs for healthcare organizations. Offline or self-hosted. No AI on your data.">
+<meta property="og:description" content="Govern the AI. Teach the People. Privacute is a healthcare AI governance and risk partner: AI readiness, vendor, and cyber risk advisory, Audacute access log review (offline or self-hosted, no AI on your data), and staff training.">
 <meta property="og:image" content="https://privacute.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -41,14 +41,14 @@
 <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 30% 40%,#000,transparent);mask-image:radial-gradient(ellipse 70% 80% at 30% 40%,#000,transparent)"></div>
 <div style="position:absolute;left:-10%;top:-20%;width:90%;height:140%;background:radial-gradient(ellipse,rgba(168,85,247,.20) 0%,transparent 66%)"></div>
 <div style="position:relative;max-width:1100px;margin:0 auto;text-align:center">
-<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:18px">Healthcare AI access governance</div>
-<h1 style="font:700 clamp(1.9rem,4vw,3.1rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 auto 18px;max-width:30ch">Know what your healthcare organization’s AI tools and service accounts can access.</h1>
-<p style="max-width:56ch;margin:0 auto 24px;color:rgba(242,242,245,.82)">Audacute reviews AI-agent and service-account access logs. Your logs never leave your environment.</p>
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:18px">Healthcare AI governance and risk partner</div>
+<h1 style="font:700 clamp(1.9rem,4vw,3.1rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 auto 18px;max-width:30ch">Govern the AI. Teach the People.</h1>
+<p style="max-width:56ch;margin:0 auto 24px;color:rgba(242,242,245,.82)">Advisory on AI readiness, vendor, and cyber risk. Audacute, our offline access log review with no AI on your data. Training for your staff.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
 <a href="mailto:info@privacute.com?subject=Early%20adopter%20inquiry" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Join early adopters</a>
 </div>
-<div style="margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;max-width:760px;margin-left:auto;margin-right:auto;text-align:left">
-<sc-for list="{{ cards }}" as="c" hint-placeholder-count="6"><a href="#" onClick="{{ c.go }}" style="display:flex;flex-direction:column;gap:6px;min-height:120px;padding:20px 22px;align-content:start;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(10,10,17,.74);backdrop-filter:blur(4px);color:#F2F2F5;transition:transform .2s,border-color .2s,background .2s" style-hover="border-color:#A855F7;background:rgba(168,85,247,.14);transform:translateY(-3px);color:#F2F2F5" style-focus="outline:2px solid #C084FC;outline-offset:2px"><span style="display:flex;justify-content:space-between;align-items:center;font:500 22px 'Space Grotesk',sans-serif">{{ c.title }}<span style="color:#C084FC;font:500 16px 'JetBrains Mono',monospace">&rarr;</span></span><span style="font-size:14px;line-height:1.45;color:rgba(242,242,245,.8)">{{ c.line }}</span></a></sc-for>
+<div style="margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;max-width:1000px;margin-left:auto;margin-right:auto;text-align:left">
+<sc-for list="{{ cards }}" as="c" hint-placeholder-count="3"><a href="#" onClick="{{ c.go }}" style="display:flex;flex-direction:column;gap:6px;min-height:120px;padding:20px 22px;align-content:start;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(10,10,17,.74);backdrop-filter:blur(4px);color:#F2F2F5;transition:transform .2s,border-color .2s,background .2s" style-hover="border-color:#A855F7;background:rgba(168,85,247,.14);transform:translateY(-3px);color:#F2F2F5" style-focus="outline:2px solid #C084FC;outline-offset:2px"><span style="display:flex;justify-content:space-between;align-items:center;font:500 22px 'Space Grotesk',sans-serif">{{ c.title }}<span style="color:#C084FC;font:500 16px 'JetBrains Mono',monospace">&rarr;</span></span><span style="font-size:14px;line-height:1.45;color:rgba(242,242,245,.8)">{{ c.line }}</span></a></sc-for>
 </div>
 </div>
 </section>
@@ -59,7 +59,7 @@
 <div><div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">01 / Company overview</div>
 <h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0">Know what your AI can reach.</h2></div>
 <div style="color:rgba(242,242,245,.82);display:grid;gap:18px;max-width:64ch">
-<p style="margin:0">Privacute is a Maryland company that helps healthcare organizations see which AI tools and service accounts touch their systems. We build Audacute and teach staff to work alongside AI.</p>
+<p style="margin:0">Privacute is a Maryland company that helps healthcare organizations govern AI. We advise on AI readiness, vendor, and cyber risk, build Audacute, and teach staff to work alongside AI.</p>
 <p style="margin:0">Audacute is our access audit tool for AI-agent and service-account access review. Run it offline on Windows or self-hosted. It reads the access logs you already keep, and no AI touches your data.</p>
 <p style="margin:0">The founder’s background spans finance, IT help desk, SaaS, cybersecurity GRC and data privacy.</p>
 </div></div>
@@ -131,7 +131,7 @@
 </section>
 
 
-<section id="demo" style="display:{{ show.engage }};position:relative;padding:clamp(56px,8vw,96px) clamp(20px,5vw,64px) 0">
+<section id="demo" style="display:{{ show.demo }};position:relative;padding:clamp(56px,8vw,96px) clamp(20px,5vw,64px) 0">
 <div style="max-width:1000px;margin:0 auto">
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">Demo</div>
 <h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 24px">Watch the Demo</h2>
@@ -148,11 +148,16 @@
 <div>
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">03 / Engage</div>
 <h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 20px">Join the early adopters.</h2>
-<p style="margin:0 0 28px;color:rgba(242,242,245,.78);max-width:46ch">Audacute is open to early adopters. Tell us about your organization and we’ll reply.</p>
+<p style="margin:0 0 28px;color:rgba(242,242,245,.78);max-width:46ch">Interested in AI risk advisory, Audacute early access, or staff training? Tell us about your organization and we’ll reply.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
 <a href="mailto:info@privacute.com?subject=Early%20access%20request" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Request early access</a>
-<a href="Privacute-Capability-Statement.pdf" style="border:1px solid rgba(242,242,245,.3);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="border-color:#C084FC;color:#C084FC">Capability statement (PDF)</a>
+<a href="assets/Audacute-Synthetic-Sample-Report.pdf" download style="border:1px solid rgba(242,242,245,.3);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="border-color:#C084FC;color:#C084FC">Download Sample Audacute Report (Synthetic PDF)</a>
 </div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:20px;justify-content:center">
+<span style="font:400 14px/1.5 'JetBrains Mono',monospace;color:#F2F2F5">info@privacute.com</span>
+<button type="button" onClick="{{ copyEmail }}" style="background:transparent;border:1px solid rgba(192,132,252,.5);color:#C084FC;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border-radius:3px;cursor:pointer" style-hover="background:rgba(168,85,247,.15);color:#F2F2F5">{{ copyLabel }}</button>
+</div>
+<p style="margin:12px 0 0;color:rgba(242,242,245,.6);font-size:.9rem;text-align:center">Please do not include patient data or PHI in email inquiries.</p>
 </div>
 <div>
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,245,.6);margin-bottom:14px">Company data</div>
@@ -191,7 +196,19 @@
 </x-dc>
 <script type="text/x-dc" data-dc-script>
 class Component extends DCLogic {
-  state = { scenario: 'ok', step: 0, introDone: false, page: 'home' };
+  state = { scenario: 'ok', step: 0, introDone: false, page: 'home', copied: false };
+  copyEmail = () => {
+    const email = 'info@privacute.com';
+    const done = () => { this.setState({ copied: true }); clearTimeout(this.copyTimer); this.copyTimer = setTimeout(() => this.setState({ copied: false }), 2000); };
+    const fallback = () => {
+      const t = document.createElement('textarea');
+      t.value = email; t.setAttribute('readonly', ''); t.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+      document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(t); done();
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText('info@privacute.com').then(done, fallback); else fallback();
+  };
   introRef = (el) => { this.intro = el; };
   skipIntro = () => { this.skipped = true; };
   heroRef = (el) => { this.hero = el; };
@@ -357,6 +374,7 @@ class Component extends DCLogic {
     const navItems = nav.map(([id, label]) => ({ label, go: (e) => { e.preventDefault(); this.go(id); }, color: page === id ? '#C084FC' : '#F2F2F5', line: page === id ? '#A855F7' : 'transparent' }));
     const show = {}; ['home', 'what', 'why', 'privacy'].forEach((k) => { show[k] = page === k ? 'block' : 'none'; });
     show.industries = show.services = show.ai = show.what; show.firm = show.engage = show.why;
+    show.demo = page === 'home' || page === 'why' ? 'block' : 'none';
     const goHome = (e) => { e.preventDefault(); this.go('home'); };
     const goPrivacy = (e) => { e.preventDefault(); this.go('privacy'); };
     const deny = scenario !== 'ok';
@@ -389,8 +407,8 @@ class Component extends DCLogic {
     const blank = (v) => ({ v, color: '#C084FC', border: '1px dashed #A855F7', pad: '2px 8px' });
     return {
       pageTitle: ({ home: '', what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] ? ({ what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] + ' | Privacute') : 'Privacute | AI Access Governance for Healthcare'),
-      introRef: this.introRef, skipIntro: this.skipIntro, transRef: this.transRef, heroRef: this.heroRef, navItems, show, goHome, goPrivacy,
-      cards: [['what','What we do','Audacute reviews AI-agent and service-account access logs for healthcare organizations, plus staff training.'],['why','Why Privacute','Zero AI on your data, offline or self-hosted, tool plus training. And how to join early adopters.']].map(([id,title,line]) => ({ title, line, go: (e) => { e.preventDefault(); this.go(id); } })),
+      introRef: this.introRef, skipIntro: this.skipIntro, transRef: this.transRef, heroRef: this.heroRef, navItems, show, goHome, goPrivacy, copyEmail: this.copyEmail, copyLabel: this.state.copied ? 'Copied!' : 'Copy email',
+      cards: [['what','AI risk advisory','Evaluate AI tools and vendors before rollout. Map data, access, and cyber risk. Set practical guardrails.'],['what','Audacute','Deterministic review of AI-agent and service-account access logs. Offline or self-hosted. No AI on your data.'],['what','Staff training','Practical AI safety and access-governance training for clinical, operational, and technical teams.']].map(([id,title,line]) => ({ title, line, go: (e) => { e.preventDefault(); this.go(id); } })),
       introDisplay: introDone ? 'none' : 'block', year: new Date().getFullYear(),
       tags: ['Health systems', 'Clinics', 'Pharmacies', 'Health tech', 'AI access governance', 'Non-human identity'],
       industries: [
@@ -401,10 +419,11 @@ class Component extends DCLogic {
       ],
       scenarios, steps, outcome,
       competencies: [
-        { n: '01', title: 'Audacute access audit', body: 'Audacute reads your AI-agent and service-account access logs and flags activity for human review. An offline access audit tool for healthcare.' },
-        { n: '02', title: 'Non-human identity inventory', body: 'A list of the service accounts and AI agents found in your logs, so non-human identity management in healthcare starts from what is really there.' },
-        { n: '03', title: 'AI tool oversight', body: 'See which AI tools reach which systems and what they touched, so your team can decide what stays.' },
-        { n: '04', title: 'Staff training', body: 'Healthcare AI governance training so staff know how to work alongside AI tools and what to report.' },
+        { n: '01', title: 'AI readiness, vendor, and cyber risk advisory', body: 'We evaluate AI tools and vendors before rollout, map data and access exposure and cyber risk, and set practical governance guardrails for health systems, clinics, pharmacies, and health tech.' },
+        { n: '02', title: 'Audacute access audit', body: 'Audacute reads your AI-agent and service-account access logs and flags activity for human review. An offline access audit tool for healthcare.' },
+        { n: '03', title: 'Non-human identity inventory', body: 'A list of the service accounts and AI agents found in your logs, so non-human identity management in healthcare starts from what is really there.' },
+        { n: '04', title: 'AI tool oversight', body: 'See which AI tools reach which systems and what they touched, so your team can decide what stays.' },
+        { n: '05', title: 'Staff training', body: 'Practical AI safety and access-governance training for clinical, operational, and technical teams, so staff know how to work alongside AI tools and what to report.' },
       ],
       diffs: [
         { n: 'A', title: 'Zero AI on your data', body: 'Audacute runs no AI on your data. Your access logs stay in your environment.' },
