@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacute | Cybersecurity GRC and privacy advisory</title>
+<title>Privacute | AI Access Governance for Healthcare</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -11,13 +11,13 @@
 <x-dc>
 <helmet>
 <meta name="design_doc_mode" content="canvas-off">
-<meta name="description" content="Pass the audit. Win the deal. One program, built for your industry. Cybersecurity GRC and privacy. Professional services for government and regulated industries.">
+<meta name="description" content="Govern the AI. Teach the People. Audacute reviews AI-agent and service-account access logs for healthcare organizations. Offline or self-hosted. No AI on your data.">
 <meta name="theme-color" content="#0A0A11">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Privacute">
-<meta property="og:title" content="Privacute | Cybersecurity GRC and privacy advisory">
-<meta property="og:description" content="Pass the audit. Win the deal. One program, built for your industry. Cybersecurity GRC and privacy.">
+<meta property="og:title" content="Privacute | AI Access Governance for Healthcare">
+<meta property="og:description" content="Govern the AI. Teach the People. Audacute reviews AI-agent and service-account access logs for healthcare organizations. Offline or self-hosted. No AI on your data.">
 <meta property="og:image" content="https://privacute.com/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -31,7 +31,7 @@
 <button onClick="{{ skipIntro }}" style="position:fixed;right:20px;bottom:20px;z-index:101;display:{{ introDisplay }};background:transparent;border:1px solid rgba(192,132,252,.5);color:#C084FC;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;border-radius:3px;cursor:pointer" style-hover="background:rgba(168,85,247,.15);color:#F2F2F5">Skip intro</button>
 
 <header style="position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px clamp(20px,5vw,64px);background:rgba(10,10,17,.82);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.06)">
-<a href="#" onClick="{{ goHome }}"><img src="assets/lockup-primary-knockout.svg" alt="Privacute" style="height:26px;display:block"></a>
+<div style="display:flex;flex-direction:column;gap:5px"><a href="#" onClick="{{ goHome }}"><img src="assets/lockup-primary-knockout.svg" alt="Privacute" style="height:26px;display:block"></a><span style="font:400 10px/1.2 'JetBrains Mono',monospace;letter-spacing:.1em;color:rgba(192,132,252,.8);white-space:nowrap">Govern the AI. Teach the People.</span></div>
 <nav class="pv-nav" style="display:flex;gap:28px;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase">
 <sc-for list="{{ navItems }}" as="n" hint-placeholder-count="6"><a href="#" onClick="{{ n.go }}" style="color:{{ n.color }};border-bottom:1px solid {{ n.line }};padding-bottom:4px" style-hover="color:#C084FC">{{ n.label }}</a></sc-for>
 </nav>
@@ -41,11 +41,11 @@
 <div style="position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 30% 40%,#000,transparent);mask-image:radial-gradient(ellipse 70% 80% at 30% 40%,#000,transparent)"></div>
 <div style="position:absolute;left:-10%;top:-20%;width:90%;height:140%;background:radial-gradient(ellipse,rgba(168,85,247,.20) 0%,transparent 66%)"></div>
 <div style="position:relative;max-width:1100px;margin:0 auto;text-align:center">
-<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:18px">Professional services · Cybersecurity GRC &amp; privacy</div>
-<h1 style="font:700 clamp(1.9rem,4vw,3.1rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 auto 18px;max-width:26ch">Pass the audit. Win the deal. One program, built for your industry.</h1>
-<p style="max-width:56ch;margin:0 auto 24px;color:rgba(242,242,245,.82)">Turn the security review from a delay into a differentiator.</p>
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:18px">Healthcare AI access governance</div>
+<h1 style="font:700 clamp(1.9rem,4vw,3.1rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 auto 18px;max-width:30ch">Know what your healthcare organization’s AI tools and service accounts can access.</h1>
+<p style="max-width:56ch;margin:0 auto 24px;color:rgba(242,242,245,.82)">Audacute reviews AI-agent and service-account access logs. Your logs never leave your environment.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
-<a href="mailto:info@privacute.com?subject=Engagement%20inquiry" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Start a conversation</a>
+<a href="mailto:info@privacute.com?subject=Early%20adopter%20inquiry" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Join early adopters</a>
 </div>
 <div style="margin-top:clamp(28px,4vw,44px);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;max-width:760px;margin-left:auto;margin-right:auto;text-align:left">
 <sc-for list="{{ cards }}" as="c" hint-placeholder-count="6"><a href="#" onClick="{{ c.go }}" style="display:flex;flex-direction:column;gap:6px;min-height:120px;padding:20px 22px;align-content:start;border:1px solid rgba(255,255,255,.14);border-radius:4px;background:rgba(10,10,17,.74);backdrop-filter:blur(4px);color:#F2F2F5;transition:transform .2s,border-color .2s,background .2s" style-hover="border-color:#A855F7;background:rgba(168,85,247,.14);transform:translateY(-3px);color:#F2F2F5" style-focus="outline:2px solid #C084FC;outline-offset:2px"><span style="display:flex;justify-content:space-between;align-items:center;font:500 22px 'Space Grotesk',sans-serif">{{ c.title }}<span style="color:#C084FC;font:500 16px 'JetBrains Mono',monospace">&rarr;</span></span><span style="font-size:14px;line-height:1.45;color:rgba(242,242,245,.8)">{{ c.line }}</span></a></sc-for>
@@ -57,10 +57,10 @@
 <section id="overview" style="display:{{ show.firm }};padding:clamp(56px,8vw,112px) clamp(20px,5vw,64px)">
 <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,80px);max-width:1200px">
 <div><div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">01 / Company overview</div>
-<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0">Compliance that holds up when it counts.</h2></div>
+<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0">Know what your AI can reach.</h2></div>
 <div style="color:rgba(242,242,245,.82);display:grid;gap:18px;max-width:64ch">
-<p style="margin:0">Privacute is a Maryland cybersecurity firm for teams that can’t afford a paper-only program. We specialize in governance, risk and compliance (GRC) and data privacy, and we map every control to the rules your industry answers to.</p>
-<p style="margin:0">Programs, assessments, audit evidence, and training that turns policy into habit. And because your newest users aren’t human, we also lock down AI agents and service accounts: scoped access, automatic expiry, every request on the record.</p>
+<p style="margin:0">Privacute is a Maryland company that helps healthcare organizations see which AI tools and service accounts touch their systems. We build Audacute and teach staff to work alongside AI.</p>
+<p style="margin:0">Audacute is our access audit tool for AI-agent and service-account access review. Run it offline on Windows or self-hosted. It reads the access logs you already keep, and no AI touches your data.</p>
 <p style="margin:0">The founder’s background spans finance, IT help desk, SaaS, cybersecurity GRC and data privacy.</p>
 </div></div>
 </section>
@@ -68,9 +68,9 @@
 
 <section id="industries" style="display:{{ show.industries }};padding:clamp(40px,6vw,80px) clamp(20px,5vw,64px)">
 <div style="max-width:1200px">
-<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">01 / Industries</div>
-<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 12px;max-width:22ch">Your industry. Your rules. One program.</h2>
-<p style="margin:0 0 36px;color:rgba(242,242,245,.75);max-width:60ch">Every sector faces a different auditor. We map governance, risk, compliance and privacy work to the requirements that apply to you.</p>
+<div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">01 / Who we serve</div>
+<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 12px;max-width:22ch">Who we serve.</h2>
+<p style="margin:0 0 36px;color:rgba(242,242,245,.75);max-width:60ch">Healthcare AI governance for the teams that run care and the systems behind it. Every review is built from your own access logs.</p>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px">
 <sc-for list="{{ industries }}" as="i" hint-placeholder-count="4"><div style="padding:24px;border:1px solid rgba(255,255,255,.1);border-radius:4px;background:rgba(10,10,17,.82)" style-hover="border-color:rgba(168,85,247,.6)"><div style="font:500 11px 'JetBrains Mono',monospace;letter-spacing:.14em;color:#C084FC;margin-bottom:12px">{{ i.n }}</div><div style="font:600 1.25rem 'Space Grotesk',sans-serif;margin-bottom:6px">{{ i.title }}</div><div style="font:400 12.5px/1.6 'JetBrains Mono',monospace;color:rgba(242,242,245,.7)">{{ i.note }}</div></div></sc-for>
 </div></div></section>
@@ -93,9 +93,10 @@
 <section id="ai-access" style="display:{{ show.ai }};padding:clamp(40px,6vw,80px) clamp(20px,5vw,64px)">
 <div style="max-width:1200px">
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">03 / AI access governance</div>
-<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 12px;max-width:20ch">Governing the AI: scope it, expire it, deny the rest.</h2>
-<p style="margin:0 0 12px;font:500 clamp(1.05rem,1.8vw,1.25rem)/1.35 'Space Grotesk',sans-serif;color:#F2F2F5">Govern the AI. Teach the people.</p>
-<p style="margin:0 0 32px;color:rgba(242,242,245,.7);max-width:60ch">Our AI governance work puts AI agents and service accounts under the same discipline as people: narrow, short-lived access, and a record of every request. Pick a request to see the model.</p>
+<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 12px;max-width:20ch">Govern the AI. Teach the People.</h2>
+<p style="margin:0 0 12px;font:500 clamp(1.05rem,1.8vw,1.25rem)/1.35 'Space Grotesk',sans-serif;color:#F2F2F5">AI access governance for healthcare starts with the logs.</p>
+<p style="margin:0 0 32px;color:rgba(242,242,245,.7);max-width:60ch">Audacute reads the access logs you already keep and flags what deserves a human look. It runs no AI on your data. Choose how to run it: Local Offline (Windows) or Self-Hosted Container.</p>
+<div style="font:500 11px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,242,245,.6);margin-bottom:12px">Illustrative example: reviewing an access log</div>
 <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px">
 <sc-for list="{{ scenarios }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.pick }}" style="cursor:pointer;font:500 12px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:10px 14px;border-radius:3px;color:{{ s.color }};background:{{ s.bg }};border:1px solid {{ s.border }}">{{ s.label }}</button></sc-for>
 </div>
@@ -135,10 +136,10 @@
 <div style="position:relative;max-width:1200px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:clamp(32px,6vw,96px)">
 <div>
 <div style="font:500 12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#C084FC;margin-bottom:14px">03 / Engage</div>
-<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 20px">Let’s scope your program.</h2>
-<p style="margin:0 0 28px;color:rgba(242,242,245,.78);max-width:46ch">Available for engagements, pilots, and teaming as prime or subcontractor. Maryland small business.</p>
+<h2 style="font:600 clamp(1.8rem,3.6vw,2.6rem)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin:0 0 20px">Join the early adopters.</h2>
+<p style="margin:0 0 28px;color:rgba(242,242,245,.78);max-width:46ch">Audacute is open to early adopters. Tell us about your organization and we’ll reply.</p>
 <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
-<a href="mailto:info@privacute.com?subject=Engagement%20inquiry" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Start a conversation</a>
+<a href="mailto:info@privacute.com?subject=Early%20access%20request" style="background:linear-gradient(135deg,#4C63FF,#A855F7);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="filter:brightness(1.12);color:#F2F2F5">Request early access</a>
 <a href="Privacute-Capability-Statement.pdf" style="border:1px solid rgba(242,242,245,.3);color:#F2F2F5;font:500 13px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:15px 22px;border-radius:3px" style-hover="border-color:#C084FC;color:#C084FC">Capability statement (PDF)</a>
 </div>
 </div>
@@ -172,6 +173,7 @@
 </div>
 <footer style="padding:28px clamp(20px,5vw,64px);border-top:1px solid rgba(255,255,255,.06);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font:400 12px 'JetBrains Mono',monospace;letter-spacing:.08em;color:rgba(242,242,245,.6)">
 <span>© {{ year }} Privacute · Maryland · <a href="#" onClick="{{ goPrivacy }}" style="color:rgba(242,242,245,.6);text-decoration:underline" style-hover="color:#F2F2F5">Privacy</a></span>
+<span style="color:rgba(192,132,252,.8)">Govern the AI. Teach the People.</span>
 <span>Founder experience reflects prior roles, not corporate past performance.</span>
 </footer>
 </div>
@@ -226,7 +228,7 @@ class Component extends DCLogic {
   }
   setTitle(p) {
     const t = { home: '', what: 'What we do', why: 'Why us', privacy: 'Privacy policy' }[p];
-    document.title = t ? `${t} | Privacute` : 'Privacute | Cybersecurity GRC and privacy advisory';
+    document.title = t ? `${t} | Privacute` : 'Privacute | AI Access Governance for Healthcare';
   }
   componentWillUnmount() { cancelAnimationFrame(this.raf); cancelAnimationFrame(this.hraf); removeEventListener("mousemove", this.onMove); clearInterval(this.timer); document.body.style.overflow = ''; }
   finishIntro(instant) {
@@ -347,59 +349,60 @@ class Component extends DCLogic {
     const goHome = (e) => { e.preventDefault(); this.go('home'); };
     const goPrivacy = (e) => { e.preventDefault(); this.go('privacy'); };
     const deny = scenario !== 'ok';
-    const sc = [['ok', 'In-scope request'], ['out', 'Out-of-scope request'], ['exp', 'Expired access']];
+    const sc = [['ok', 'Routine access'], ['rep', 'Repeated denied access'], ['out', 'Access outside role'], ['exp', 'Retired service account']];
     const scenarios = sc.map(([id, label]) => {
       const on = scenario === id;
       return { label, pick: () => this.setState({ scenario: id, step: 0 }), color: on ? '#F2F2F5' : '#C084FC', bg: on ? 'rgba(168,85,247,.25)' : 'transparent', border: on ? '#A855F7' : 'rgba(192,132,252,.35)' };
     });
-    const reqDetail = { ok: 'agent → read:records', out: 'agent → delete:records', exp: 'agent → read:records (after expiry)' }[scenario];
-    const tokDetail = { ok: 'scope: read:records · expires in minutes', out: 'scope: read:records · expires in minutes', exp: 'scope: read:records · expired' }[scenario];
-    const evalDetail = { ok: 'in scope · unexpired', out: 'action not in approved scope', exp: 'access past expiry' }[scenario];
+    const reqDetail = { ok: 'agent-svc-04 → read:records', rep: 'agent-svc-07 → read:records (refused, repeated)', out: 'agent-svc-04 → delete:records', exp: 'svc-legacy-02 → read:records' }[scenario];
+    const tokDetail = { ok: 'role: read:records · status: active', rep: 'role: read:records · status: active', out: 'role: read:records · status: active', exp: 'role: read:records · status: retired' }[scenario];
+    const evalDetail = { ok: 'matches role · account active', rep: 'same refused request, again and again', out: 'action is not part of its role', exp: 'account was retired, still in use' }[scenario];
     const raw = [
-      { title: 'Agent request', detail: reqDetail },
-      { title: 'Scoped, short-lived token', detail: tokDetail },
-      { title: 'Evaluate', detail: evalDetail },
-      { title: deny ? 'Deny + alert' : 'Allow', detail: deny ? 'security team notified' : 'access granted within scope' },
+      { title: 'Log entry', detail: reqDetail },
+      { title: 'Account and role', detail: tokDetail },
+      { title: 'Compare', detail: evalDetail },
+      { title: deny ? 'Flagged for review' : 'No flag', detail: deny ? 'added to the review list' : 'nothing to review' },
     ];
     const steps = raw.map((s, i) => {
       const on = step === i, past = step > i;
       return { n: 'STEP 0' + (i + 1), title: s.title, detail: s.detail, bg: on ? 'rgba(168,85,247,.16)' : 'rgba(255,255,255,.02)', border: on ? '#A855F7' : 'rgba(255,255,255,.1)', opacity: on || past ? 1 : 0.45 };
     });
     const shown = step >= 3;
+    const flagLog = { rep: 'The same refused request keeps repeating. Flagged for a person to review.', out: 'Activity outside the account’s role. Flagged for a person to review.', exp: 'A retired service account is still in use. Flagged for a person to review.' }[scenario];
     const outcome = {
-      verdict: shown ? (deny ? 'DENIED · ALERT SENT · AUDIT RECORD WRITTEN' : 'ALLOWED · AUDIT RECORD WRITTEN') : 'EVALUATING…',
-      log: shown ? (deny ? (scenario === 'out' ? 'Request outside approved scope. Denied; security team alerted.' : 'Request made after access expired. Denied; security team alerted.') : 'Request within approved scope. Every request is logged, allowed or not.') : 'Checking scope and expiry.',
+      verdict: shown ? (deny ? 'FLAGGED FOR REVIEW · ILLUSTRATIVE EXAMPLE' : 'NO FLAG · ILLUSTRATIVE EXAMPLE') : 'REVIEWING LOG…',
+      log: shown ? (deny ? flagLog : 'Activity matches the account’s role. Nothing to flag. Audacute reviews logs after the fact; it does not block access.') : 'Comparing the entry to the account’s role and status.',
       color: deny && shown ? '#F2F2F5' : '#C084FC', border: shown ? '#A855F7' : 'rgba(255,255,255,.1)', bg: shown ? 'rgba(168,85,247,.1)' : 'rgba(255,255,255,.02)', opacity: shown ? 1 : 0.5,
     };
     const ph = (v) => ({ v, color: '#F2F2F5', border: 'none', pad: '0' });
     const blank = (v) => ({ v, color: '#C084FC', border: '1px dashed #A855F7', pad: '2px 8px' });
     return {
-      pageTitle: ({ home: '', what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] ? ({ what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] + ' | Privacute') : 'Privacute | Cybersecurity GRC and privacy advisory'),
+      pageTitle: ({ home: '', what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] ? ({ what: 'What we do', why: 'Why Privacute', privacy: 'Privacy policy' }[page] + ' | Privacute') : 'Privacute | AI Access Governance for Healthcare'),
       introRef: this.introRef, skipIntro: this.skipIntro, transRef: this.transRef, heroRef: this.heroRef, navItems, show, goHome, goPrivacy,
-      cards: [['what','What we do','Cybersecurity GRC, data privacy, AI access governance and training, mapped to your industry.'],['why','Why Privacute','Programs and people together, ready for AI, your data stays yours. And how to engage us.']].map(([id,title,line]) => ({ title, line, go: (e) => { e.preventDefault(); this.go(id); } })),
+      cards: [['what','What we do','Audacute reviews AI-agent and service-account access logs for healthcare organizations, plus staff training.'],['why','Why Privacute','Zero AI on your data, offline or self-hosted, tool plus training. And how to join early adopters.']].map(([id,title,line]) => ({ title, line, go: (e) => { e.preventDefault(); this.go(id); } })),
       introDisplay: introDone ? 'none' : 'block', year: new Date().getFullYear(),
-      tags: ['Healthcare', 'Financial services', 'SaaS', 'Regulated industries', 'GRC', 'Data privacy'],
+      tags: ['Health systems', 'Clinics', 'Pharmacies', 'Health tech', 'AI access governance', 'Non-human identity'],
       industries: [
-        { n: '01', title: 'Healthcare', note: 'Alignment with HIPAA security requirements.' },
-        { n: '02', title: 'Financial services', note: 'Risk and control programs for financial teams.' },
-        { n: '03', title: 'SaaS', note: 'Security and privacy programs for software companies.' },
-        { n: '04', title: 'And more', note: 'Other regulated and data-heavy industries.' },
+        { n: '01', title: 'Health systems & hospitals', note: 'Reviewed from your own logs: which AI tools and service accounts reach clinical and business systems.' },
+        { n: '02', title: 'Outpatient clinics & practices', note: 'Reviewed from your own logs: AI agents and shared service accounts in smaller environments.' },
+        { n: '03', title: 'Pharmacies & specialty care', note: 'Reviewed from your own logs: automated accounts that touch pharmacy and specialty-care systems.' },
+        { n: '04', title: 'Health tech teams', note: 'Reviewed from your own logs: service accounts and AI agents across your product and support stack.' },
       ],
       scenarios, steps, outcome,
       competencies: [
-        { n: '01', title: 'Cybersecurity GRC', body: 'Governance, risk and compliance programs mapped to the frameworks and regulations your industry answers to.' },
-        { n: '02', title: 'Data privacy', body: 'Privacy program support, including alignment with HIPAA security requirements for healthcare.' },
-        { n: '03', title: 'AI & non-human identity governance', body: 'We govern access for AI agents and service accounts: least-privilege, expiring access, an audit record for every request and alerts on denials. The evidence supports NIST SP 800-53 access control (AC) and audit (AU) controls.' },
-        { n: '04', title: 'Training for your people', body: 'Teaching the teams who work alongside AI and sensitive data to do it safely.' },
+        { n: '01', title: 'Audacute access audit', body: 'Audacute reads your AI-agent and service-account access logs and flags activity for human review. An offline access audit tool for healthcare.' },
+        { n: '02', title: 'Non-human identity inventory', body: 'A list of the service accounts and AI agents found in your logs, so non-human identity management in healthcare starts from what is really there.' },
+        { n: '03', title: 'AI tool oversight', body: 'See which AI tools reach which systems and what they touched, so your team can decide what stays.' },
+        { n: '04', title: 'Staff training', body: 'Healthcare AI governance training so staff know how to work alongside AI tools and what to report.' },
       ],
       diffs: [
-        { n: 'A', title: 'Programs and people together', body: 'Governance, privacy and training delivered as one engagement, so policy becomes practice.' },
-        { n: 'B', title: 'Ready for AI', body: 'We treat AI agents and non-human identities as first-class risks, with deny-and-alert on out-of-scope or expired access.' },
-        { n: 'C', title: 'Your data stays yours', body: 'Access and audit data stay in your environment.' },
+        { n: 'A', title: 'Zero AI on your data', body: 'Audacute runs no AI on your data. Your access logs stay in your environment.' },
+        { n: 'B', title: 'Offline or self-hosted', body: 'Run Audacute Local Offline on Windows, or as a Self-Hosted Container. Either way, the logs stay with you.' },
+        { n: 'C', title: 'Tool plus staff training', body: 'Audacute shows what AI tools and service accounts can reach. Healthcare AI governance training helps staff work alongside them.' },
       ],
       company: [
         { k: 'NAICS', ...ph('541512 Computer Systems Design Services (primary)') }, { k: 'NAICS', ...ph('513210 Software Publishers (secondary)') },
-        { k: 'Location', ...ph('Maryland') },
+        { k: 'Location', ...ph('Maryland') }, { k: 'Status', ...ph('Maryland small business') }, { k: 'Contact', ...ph('info@privacute.com') },
       ],
     };
   }
